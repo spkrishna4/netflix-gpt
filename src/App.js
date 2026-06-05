@@ -1,10 +1,10 @@
 import './App.css';
+import Body from './Components/Body';
 
 function App() {
   return (
-<div className='text-xl underline font-extrabold text-green-800'>
-hi Tailwind
-</div>
+<Body/> 
+
   );
 }
 
